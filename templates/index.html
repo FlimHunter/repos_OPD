@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Квадратное уравнение</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            margin: 40px;
+        }
+
+        input{
+            margin: 5px;
+            padding: 5px;
+        }
+
+        button{
+            padding: 5px 10px;
+        }
+
+        .result{
+            margin-top: 20px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Нахождение корней квадратного уравнения</h1>
+
+    <form method="post">
+
+        <input type="text" name="a" placeholder="Введите a">
+
+        <input type="text" name="b" placeholder="Введите b">
+
+        <input type="text" name="c" placeholder="Введите c">
+
+        <br>
+
+        <button type="submit">Решить</button>
+
+    </form>
+
+    <h2>{{ equation }}</h2>
+
+    <div class="result">
+        {{ result|safe }}
+    </div>
+
+</body>
+</html>
